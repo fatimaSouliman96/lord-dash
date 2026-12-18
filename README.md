@@ -1,69 +1,40 @@
-# React + TypeScript + Vite
+Lord — Internet Services Admin Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A comprehensive, responsive admin panel built to manage operations, service coverage, subscription packages, and customer data for the Lord internet services platform.
+🔒 Note: A live demo link is omitted to maintain system privacy and data security.
 
-Currently, two official plugins are available:
+✨ Key Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+• Authentication & Session Management: Secure admin login and protected routes managed with js-cookie and React Router v7.
+• Service Coverage Management (Full CRUD): Complete control over supported Cities, Areas/Zones, and physical Branches.
+• Packages & ISPs Management (Full CRUD): Create, update, and organize internet Packages and Internet Service Providers (ISPs).
+• Customer & Content Management: Manage Customers, FAQs, and general Platform Settings from a centralized interface.
+• Robust Form Validation: Strict client-side schema validation powered by React Hook Form and Zod, paired with real-time feedback via React Hot Toast.
+• Modern UI & Smooth Interactions: Responsive layout built with Tailwind CSS v4, enhanced with Framer Motion and Lottie animations.
 
-## Expanding the ESLint configuration
+🛠️ Tech Stack
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+• Framework: React 19 (Vite 7)
+• Language: TypeScript
+• Styling: Tailwind CSS v4
+• Forms & Validation: React Hook Form, Zod
+• Routing & Auth: React Router v7, js-cookie
+• HTTP & Feedback: Axios, React Hot Toast
+• Animations & UI: Framer Motion, Lottie React, Swiper.js, React Icons
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+🚀 Getting Started
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+1. Clone the repository:bash
+git clone https://github.com/your-username/your-repo-name.git
+Use code with caution.
+2. Install dependencies:bash
+npm install
+Use code with caution.
+3. Set up environment variables:
+Create a .env file in the root directory and add your API base URL:env
+VITE_API_URL=your_backend_api_url_here
+Use code with caution.
+4. Run the development server:bash
+npm run dev
+Use code with caution.
+Open http://localhost:5173 in your browser to view the dashboard.
